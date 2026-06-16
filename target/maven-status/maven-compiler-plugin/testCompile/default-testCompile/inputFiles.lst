@@ -1,0 +1,3 @@
+/home/sai/devPrac/java-docker-build-tutorial/src/test/java/com/miguno/javadockerbuild/SmokeTest.java
+/home/sai/devPrac/java-docker-build-tutorial/src/test/java/com/miguno/javadockerbuild/controllers/WelcomeControllerIT.java
+/home/sai/devPrac/java-docker-build-tutorial/src/test/java/com/miguno/javadockerbuild/controllers/WelcomeControllerTest.java

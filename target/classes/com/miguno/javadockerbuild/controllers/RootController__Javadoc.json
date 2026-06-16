@@ -1,0 +1,1 @@
+{"doc":"Implements a basic landing page at endpoint `/`. ","fields":[],"enumConstants":[],"methods":[{"name":"root","paramTypes":[],"doc":" Returns a basic landing page for this application.\n\n @return Basic landing page in HTML format.\n"}],"constructors":[]}

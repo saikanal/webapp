@@ -1,0 +1,11 @@
+com/miguno/javadockerbuild/App.class
+com/miguno/javadockerbuild/security/AppSecurityConfiguration__Javadoc.json
+com/miguno/javadockerbuild/controllers/WelcomeController.class
+com/miguno/javadockerbuild/security/CustomCsrfFilter.class
+com/miguno/javadockerbuild/controllers/RootController__Javadoc.json
+com/miguno/javadockerbuild/controllers/WelcomeController__Javadoc.json
+com/miguno/javadockerbuild/App__Javadoc.json
+com/miguno/javadockerbuild/controllers/RootController.class
+com/miguno/javadockerbuild/security/AppSecurityConfiguration.class
+com/miguno/javadockerbuild/models/Welcome.class
+com/miguno/javadockerbuild/security/CustomCsrfFilter__Javadoc.json
